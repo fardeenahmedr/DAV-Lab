@@ -1,0 +1,14 @@
+existing_column,another_column,category_column,numeric_column,column1,column2
+45,120,A,200,John,85
+60,90,B,150,Alice,92
+75,80,A,180,Bob,78
+30,110,C,95,Charlie,88
+55,70,B,210,David,91
+90,50,A,300,Eva,95
+40,130,C,120,Frank,67
+65,85,B,175,Grace,89
+80,60,A,250,Henry,94
+50,95,C,140,Ivy,82
+60,90,B,150,Alice,92
+,85,B,160,Jack,90
+70,,A,220,Kate,87
